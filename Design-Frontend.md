@@ -1,4 +1,4 @@
-## Component Hierarchy 
+## Design Frontend
 
 ### Root Hierarchy
 - App
@@ -13,7 +13,7 @@
     - State: 
       - current track
         - for: id, image, title, user, song_url
-![Trackplayer](https://github.com/Mpompili/VSImages/blob/master/trackplayer.png?raw=true)
+![Trackplayer](https://github.com/harypham/soudcloud-idea/blob/master/images/trackplayer.png?raw=true)
 ### App 
 ### NavBar
 - NavBarContainer + NavBarComponent 
@@ -30,7 +30,7 @@
     - errors 
     - input state (pre-filled values stay if unsuccessful submit) 
 
-![SessionForm](https://github.com/Mpompili/VSImages/blob/master/SessionFrom.png?raw=true)
+![SessionForm](https://github.com/harypham/soudcloud-idea/blob/master/images/SessionFrom.png?raw=true)
 ### Tracks
   - TrackIndexContainer + TrackIndex 
     - Routes: 
@@ -39,7 +39,7 @@
     - State: 
       - tracks
       - users
-![TrackIndex](https://github.com/Mpompili/VSImages/blob/master/trackIndex.png?raw=true)
+![TrackIndex](https://github.com/harypham/soudcloud-idea/blob/master/images/trackIndex.png?raw=true)
   - TrackShowContainer + TrackShow 
     - Routes: 
       - /tracks/:track_id
@@ -52,7 +52,7 @@
         - State: 
           - comments 
             - *has user data*
-![TrackShow](https://github.com/Mpompili/VSImages/blob/master/TrackShow.png?raw=true)
+![TrackShow](https://github.com/harypham/soudcloud-idea/blob/master/images/TrackShow.png?raw=true)
   - TrackFormContainer + TrackForm 
     - Routes: 
       - /tracks/new 
@@ -60,7 +60,7 @@
     - State: 
       - tracks
         - *if editing needs prefill* 
-![TrackForm](https://github.com/Mpompili/VSImages/blob/master/trackFrom.png?raw=true)
+![TrackForm](https://github.com/harypham/soudcloud-idea/blob/master/images/trackFrom.png?raw=true)
 ### Users
   - UserShowContainer + UserShow 
     - Routes: 
@@ -71,7 +71,7 @@
     - Nested Componenets:
       - TrackIndexContainer + TrackIndex 
         - *filtered to only show user's uplaoded tracks*
-![UserShow](https://github.com/Mpompili/VSImages/blob/master/usershow.png?raw=true)
+![UserShow](https://github.com/harypham/soudcloud-idea/blob/master/images/usershow.png?raw=true)
 ### Footer 
   - FooterContainer + Footer
     - Rotues: all 
