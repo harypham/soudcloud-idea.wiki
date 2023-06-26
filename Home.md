@@ -7,14 +7,14 @@ Welcome to the Hỏi Dân IT - Clone SoundCloud wiki!
 
 
 
-2. > [Design Frontend](https://github.com/harypham/soudcloud-idea/Design-Frontend)
+2. > [Design Frontend](https://github.com/harypham/soudcloud-idea/wiki/Design-Frontend)
 
 
 
-3. > [Database Schema](https://github.com/harypham/soudcloud-idea/Database-Schema)
+3. > [Database Schema](https://github.com/harypham/soudcloud-idea/wiki/Database-Schema)
 
 
 
-4. > [Routes](https://github.com/harypham/soudcloud-idea/Routes)
+4. > [Routes](https://github.com/harypham/soudcloud-idea/wiki/Routes)
 
-5. > [State Shape](https://github.com/harypham/soudcloud-idea/State-Shape)
+5. > [State Shape](https://github.com/harypham/soudcloud-idea/wiki/State-Shape)
