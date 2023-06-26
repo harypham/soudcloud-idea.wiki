@@ -1,10 +1,10 @@
 Welcome to the vibesky wiki!
 
 ## SoundCloud Clone
-[vibesky Heroku]() This Link Doesn't Work Yet :D 
+[Về Tác Giả Hỏi Dân IT](https://youtube.com/@hoidanit)
 
-+ [MVP List](https://github.com/Mpompili/vibesky/wiki/MVP-List)
-+ [Component Hierarchy](https://github.com/Mpompili/vibesky/wiki/Component-Hierarchy)
-+ [Database Schema](https://github.com/Mpompili/vibesky/wiki/Database-Schema)
-+ [Routes](https://github.com/Mpompili/vibesky/wiki/Routes)
-+ [State Shape](https://github.com/Mpompili/vibesky/wiki/State-Shape)
++ [Todo List](https://github.com/harypham/soudcloud-idea/wiki/Todo-List)
++ [Component Hierarchy](https://github.com/harypham/soudcloud-idea/Component-Hierarchy)
++ [Database Schema](https://github.com/harypham/soudcloud-idea/Database-Schema)
++ [Routes](https://github.com/harypham/soudcloud-idea/Routes)
++ [State Shape](https://github.com/harypham/soudcloud-idea/State-Shape)
